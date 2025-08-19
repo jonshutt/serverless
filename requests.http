@@ -1,0 +1,28 @@
+### POST to crteate
+POST https://kd7jcvk537.execute-api.us-east-1.amazonaws.com/notes
+Content-Type: application/json
+
+{
+  "content": "tsdsdfsdfsdffsdf",
+  "attachment": "sdfssdfsdfsdfsdfdfsdfsdfs"
+}
+
+### GET all
+GET https://kd7jcvk537.execute-api.us-east-1.amazonaws.com/notes
+
+
+### GET by ID
+GET https://kd7jcvk537.execute-api.us-east-1.amazonaws.com/notes/a438f5f0-7cfa-11f0-ac54-9f42d6db3754
+
+### UPDATE by id 
+PUT https://kd7jcvk537.execute-api.us-east-1.amazonaws.com/notes/a438f5f0-7cfa-11f0-ac54-9f42d6db3754
+Content-Type: application/json
+
+{
+  "content": "new",
+  "attachment": "new.jpg"
+}
+
+### DELETE by id 
+DELETE https://kd7jcvk537.execute-api.us-east-1.amazonaws.com/notes/a438f5f0-7cfa-11f0-ac54-9f42d6db3754
+
